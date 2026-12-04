@@ -1,0 +1,37 @@
+[
+ {
+  "seed": 0,
+  "declared_steps": 350000,
+  "actual_steps": 352256,
+  "lr_end": 0.0,
+  "sec": 55.4
+ },
+ {
+  "seed": 1,
+  "declared_steps": 350000,
+  "actual_steps": 352256,
+  "lr_end": 0.0,
+  "sec": 46.8
+ },
+ {
+  "seed": 2,
+  "declared_steps": 350000,
+  "actual_steps": 352256,
+  "lr_end": 0.0,
+  "sec": 51.9
+ },
+ {
+  "seed": 3,
+  "declared_steps": 350000,
+  "actual_steps": 352256,
+  "lr_end": 0.0,
+  "sec": 49.6
+ },
+ {
+  "seed": 4,
+  "declared_steps": 350000,
+  "actual_steps": 352256,
+  "lr_end": 0.0,
+  "sec": 48.1
+ }
+]
