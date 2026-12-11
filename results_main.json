@@ -1,0 +1,172 @@
+{
+ "protocol": {
+  "n_episodes": 100,
+  "seed0": 1000,
+  "seeds_ppo": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "seeds_qlearning": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "qlearning_train_episodes": 12000,
+  "note": "mean/sd_episode/sd_seed 三种统计量口径统一，见 README"
+ },
+ "policies": {
+  "静态均分": {
+   "shortage": {
+    "mean": 4022.12,
+    "sd_episode": 816.3093996516247,
+    "sd_seed": null
+   },
+   "cost": {
+    "mean": 950.0,
+    "sd_episode": 0.0,
+    "sd_seed": null
+   },
+   "stockout_days": {
+    "mean": 19.05,
+    "sd_episode": 1.2502524997500757,
+    "sd_seed": null
+   },
+   "service": {
+    "mean": 0.5782787373997104,
+    "sd_episode": 0.06028483630635045,
+    "sd_seed": null
+   }
+  },
+  "贪婪调配": {
+   "shortage": {
+    "mean": 3441.45,
+    "sd_episode": 542.8739157335139,
+    "sd_seed": null
+   },
+   "cost": {
+    "mean": 1067.52,
+    "sd_episode": 7.038824511596417,
+    "sd_seed": null
+   },
+   "stockout_days": {
+    "mean": 25.38,
+    "sd_episode": 0.9296463974234636,
+    "sd_seed": null
+   },
+   "service": {
+    "mean": 0.637972804062038,
+    "sd_episode": 0.03574517294872428,
+    "sd_seed": null
+   }
+  },
+  "贪婪调配(去加成)": {
+   "shortage": {
+    "mean": 3336.14,
+    "sd_episode": 604.4990081952914,
+    "sd_seed": null
+   },
+   "cost": {
+    "mean": 1094.6,
+    "sd_episode": 20.26590907674932,
+    "sd_seed": null
+   },
+   "stockout_days": {
+    "mean": 25.52,
+    "sd_episode": 1.1053588475324119,
+    "sd_seed": null
+   },
+   "service": {
+    "mean": 0.6497346728488551,
+    "sd_episode": 0.04144044652744722,
+    "sd_seed": null
+   }
+  },
+  "Q-learning": {
+   "shortage": {
+    "mean": 3567.696,
+    "sd_episode": 660.9239933724091,
+    "sd_seed": 159.21765090592183
+   },
+   "cost": {
+    "mean": 1033.7493000000006,
+    "sd_episode": 8.026140400424785,
+    "sd_seed": 15.57235115374542
+   },
+   "stockout_days": {
+    "mean": 20.773,
+    "sd_episode": 1.7982802436426062,
+    "sd_seed": 4.055155977271404
+   },
+   "service": {
+    "mean": 0.6252217529386469,
+    "sd_episode": 0.04811955819900441,
+    "sd_seed": 0.016897627402492957
+   }
+  },
+  "PPO": {
+   "shortage": {
+    "mean": 3403.858,
+    "sd_episode": 582.5121002984981,
+    "sd_seed": 19.64074133020437
+   },
+   "cost": {
+    "mean": 1056.9057000000005,
+    "sd_episode": 13.850170784516212,
+    "sd_seed": 5.025092245421973
+   },
+   "stockout_days": {
+    "mean": 23.988,
+    "sd_episode": 1.5925493094901961,
+    "sd_seed": 0.38906297690733715
+   },
+   "service": {
+    "mean": 0.6422621017650869,
+    "sd_episode": 0.03953553835418146,
+    "sd_seed": 0.002103222335936528
+   }
+  }
+ },
+ "per_seed": {
+  "Q-learning": {
+   "n_seeds": 10,
+   "shortage": [
+    3574.65,
+    3567.74,
+    3442.67,
+    3470.57,
+    3615.89,
+    3350.65,
+    3866.12,
+    3776.84,
+    3424.75,
+    3587.08
+   ],
+   "median_shortage": 3571.1949999999997,
+   "min_shortage": 3350.65,
+   "max_shortage": 3866.12
+  },
+  "PPO": {
+   "n_seeds": 5,
+   "shortage": [
+    3424.76,
+    3396.26,
+    3423.14,
+    3379.03,
+    3396.1
+   ],
+   "median_shortage": 3396.26,
+   "min_shortage": 3379.03,
+   "max_shortage": 3424.76
+  }
+ }
+}
