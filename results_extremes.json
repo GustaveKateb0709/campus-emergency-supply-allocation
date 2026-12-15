@@ -1,0 +1,36 @@
+{
+ "0.5": {
+  "static_shortage": 2007.64,
+  "greedy_shortage": 1749.4,
+  "tuned_shortage": 1682.19,
+  "tuned_cost": 571.68,
+  "ppo_shortage_mean": 1730.45,
+  "ppo_shortage_sd": 14.05614634243682,
+  "ppo_service_mean": 0.635605810106201,
+  "ppo_cost_mean": 541.5288,
+  "ppo_seeds": [
+   1722.32,
+   1741.31,
+   1744.43,
+   1733.74,
+   1710.45
+  ]
+ },
+ "2.5": {
+  "static_shortage": 9926.56,
+  "greedy_shortage": 11870.32,
+  "tuned_shortage": 11905.59,
+  "tuned_cost": 2084.92,
+  "ppo_shortage_mean": 13935.442000000001,
+  "ppo_shortage_sd": 309.7386392105449,
+  "ppo_service_mean": 0.4125945588160288,
+  "ppo_cost_mean": 1763.0240000000001,
+  "ppo_seeds": [
+   14053.6,
+   13400.81,
+   14204.74,
+   14026.46,
+   13991.6
+  ]
+ }
+}
